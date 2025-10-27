@@ -27,6 +27,8 @@ Certainly! Here is a more detailed version of the text:
             "password": "cityslicka"
         }
         ```
+     * You can get the free API key directly from the documentation at [https://reqres.in/signup](https://reqres.in/signup) and include it in the request header.
+ 
 
 
 * `Users List`
